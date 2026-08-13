@@ -1,0 +1,11 @@
+{
+  "name": "sveltekit-vite-root-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd launcher && node dev.js"
+  },
+  "devDependencies": {
+    "vite": "8.2.1"
+  }
+}
